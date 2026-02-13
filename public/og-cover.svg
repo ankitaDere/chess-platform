@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#1a1a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1000" cy="180" r="140" fill="#f5c451" opacity="0.15"/>
+  <text x="80" y="220" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="72">MateInStyle</text>
+  <text x="80" y="300" fill="#d4d4d4" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="34">Chess Traps. Stylish Wins.</text>
+  <text x="80" y="350" fill="#a3a3a3" font-family="Inter, system-ui, sans-serif" font-size="24">Learn fast. Play smart. Look good doing it.</text>
+</svg>

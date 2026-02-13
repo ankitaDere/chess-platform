@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --gold: #f5c451; }
+
+.container-mis { @apply max-w-7xl mx-auto px-4 md:px-6; }
+.card { @apply bg-neutral-900/80 border border-neutral-800 rounded-2xl p-5 shadow-soft; }
+.btn { @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-semibold bg-neutral-800 hover:bg-neutral-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--gold)] ring-offset-1 ring-offset-neutral-900; }
+.btn-primary { @apply bg-[color:var(--gold)] text-neutral-900 hover:brightness-95 shadow-glow; }
+.btn-outline { @apply bg-transparent border border-neutral-700 hover:border-neutral-600; }
+
+/* Typography polish */
+h1,h2,h3 { @apply tracking-tight; }
+p { @apply leading-relaxed; }
+
+/* Layout helpers */
+.section { @apply container-mis py-8 md:py-12; }
+.grid-cards { @apply grid gap-6 md:grid-cols-2 lg:grid-cols-3; }
+
+/* Nav link styles */
+.nav-link { @apply text-neutral-300 hover:text-white transition-colors; }
+.nav-link-active { @apply text-white; }
+
+/* Brand accents */
+.accent-bar { @apply w-16 h-1 rounded bg-[color:var(--gold)]; }
+.hero { @apply rounded-2xl border border-neutral-700 bg-gradient-to-br from-neutral-900 to-neutral-800; }
