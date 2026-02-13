@@ -1,0 +1,20 @@
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json,application/xml,text/html,text/xml,text/plain,text/css,application/javascript
+    min-response-size: 512
+
+spring:
+  application:
+    name: mateinstyle-backend
+
+  sql:
+    init:
+      mode: always
+
+  jpa:
+    defer-datasource-initialization: true
+
+cors:
+  allowed-origin-patterns: "*" # override in production with your domain
